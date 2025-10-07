@@ -1,0 +1,117 @@
+{
+  "3.10": {
+    "checksums": {
+      "source": {
+        "sha256": "ae665bc678abd9ab6a6e1573d2481625a53719bc517e9a634ed2b9fefae3817f"
+      }
+    },
+    "setuptools": {
+      "version": "65.5.1"
+    },
+    "variants": [
+      "trixie",
+      "slim-trixie",
+      "bookworm",
+      "slim-bookworm",
+      "alpine3.22",
+      "alpine3.21"
+    ],
+    "version": "3.10.18"
+  },
+  "3.11": {
+    "checksums": {
+      "source": {
+        "sha256": "8fb5f9fbc7609fa822cb31549884575db7fd9657cbffb89510b5d7975963a83a"
+      }
+    },
+    "setuptools": {
+      "version": "65.5.1"
+    },
+    "variants": [
+      "trixie",
+      "slim-trixie",
+      "bookworm",
+      "slim-bookworm",
+      "alpine3.22",
+      "alpine3.21"
+    ],
+    "version": "3.11.13"
+  },
+  "3.12": {
+    "checksums": {
+      "source": {
+        "sha256": "c30bb24b7f1e9a19b11b55a546434f74e739bb4c271a3e3a80ff4380d49f7adb"
+      }
+    },
+    "variants": [
+      "trixie",
+      "slim-trixie",
+      "bookworm",
+      "slim-bookworm",
+      "alpine3.22",
+      "alpine3.21"
+    ],
+    "version": "3.12.11"
+  },
+  "3.13": {
+    "checksums": {
+      "source": {
+        "sha256": "5462f9099dfd30e238def83c71d91897d8caa5ff6ebc7a50f14d4802cdaaa79a"
+      },
+      "windows": {
+        "sha256": "b12e2e82461ac8e51fc43289050bc8eb937a32d84ce4d242e2c88258c37cf2bb"
+      }
+    },
+    "variants": [
+      "trixie",
+      "slim-trixie",
+      "bookworm",
+      "slim-bookworm",
+      "alpine3.22",
+      "alpine3.21",
+      "windows/windowsservercore-ltsc2025",
+      "windows/windowsservercore-ltsc2022"
+    ],
+    "version": "3.13.7"
+  },
+  "3.14": {
+    "checksums": {
+      "source": {
+        "sha256": "2299dae542d395ce3883aca00d3c910307cd68e0b2f7336098c8e7b7eee9f3e9"
+      },
+      "windows": {
+        "sha256": "52ceb249f65009d936e6504f97cce42870c11358cb6e48825e893f54e11620aa"
+      }
+    },
+    "variants": [
+      "trixie",
+      "slim-trixie",
+      "bookworm",
+      "slim-bookworm",
+      "alpine3.22",
+      "alpine3.21",
+      "windows/windowsservercore-ltsc2025",
+      "windows/windowsservercore-ltsc2022"
+    ],
+    "version": "3.14.0"
+  },
+  "3.9": {
+    "checksums": {
+      "source": {
+        "sha256": "61a42919e13d539f7673cf11d1c404380e28e540510860b9d242196e165709c9"
+      }
+    },
+    "setuptools": {
+      "version": "58.1.0"
+    },
+    "variants": [
+      "trixie",
+      "slim-trixie",
+      "bookworm",
+      "slim-bookworm",
+      "alpine3.22",
+      "alpine3.21"
+    ],
+    "version": "3.9.23"
+  }
+}
